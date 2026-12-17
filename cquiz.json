@@ -1,0 +1,1986 @@
+{
+  "questions": [
+    {
+      "prompt": "Quale di questi tipi rappresenta formalmente un intero?",
+      "tags": [
+        "int-type"
+      ],
+      "pool": "type",
+      "exclude": []
+    },
+    {
+      "prompt": "Quale di questi tipi rappresenta informalmente un intero?",
+      "tags": [
+        "pointer-type",
+        "array-type"
+      ],
+      "pool": "type",
+      "exclude": [
+        "int-type"
+      ]
+    },
+    {
+      "prompt": "Quale di questi tipi rappresenta formalmente un puntatore?",
+      "tags": [
+        "pointer-type"
+      ],
+      "pool": "type",
+      "exclude": []
+    },
+    {
+      "prompt": "Quale di questi tipi rappresenta informalmente un puntatore?",
+      "tags": [
+        "informal-pointer-type"
+      ],
+      "pool": "type",
+      "exclude": [
+        "pointer-type"
+      ]
+    },
+    {
+      "prompt": "Quale di questi tipi rappresenta formalmente un decimale?",
+      "tags": [
+        "float-type"
+      ],
+      "pool": "type",
+      "exclude": []
+    },
+    {
+      "prompt": "Per quale di questi tipi vale la conversione implicita a bool?",
+      "tags": [],
+      "pool": "type",
+      "exclude": []
+    },
+    {
+      "prompt": "Qual e' il tipo del parametro argc del main?",
+      "tags": [
+        "argc-type"
+      ],
+      "pool": "type",
+      "exclude": []
+    },
+    {
+      "prompt": "Qual e' il tipo del parametro argv del main?",
+      "tags": [
+        "argv-type"
+      ],
+      "pool": "type",
+      "exclude": []
+    },
+    {
+      "prompt": "Quale di queste e' una firma standard valida per il main?",
+      "tags": [
+        "main-sig-ok"
+      ],
+      "pool": "main-sig",
+      "exclude": []
+    },
+    {
+      "prompt": "Quale di queste e' una firma standard valida per il main con argomenti?",
+      "tags": [
+        "main-args-sig-ok"
+      ],
+      "pool": "main-sig",
+      "exclude": []
+    },
+    {
+      "prompt": "Cosa rappresenta il parametro argc del main?",
+      "tags": [
+        "argc-role"
+      ],
+      "pool": "main-role",
+      "exclude": []
+    },
+    {
+      "prompt": "Cosa rappresenta il parametro argv del main?",
+      "tags": [
+        "argv-role"
+      ],
+      "pool": "main-role",
+      "exclude": []
+    },
+    {
+      "prompt": "Quale di queste e' la firma corretta di malloc?",
+      "tags": [
+        "malloc-sig-ok"
+      ],
+      "pool": "malloc-sig",
+      "exclude": []
+    },
+    {
+      "prompt": "Quale di queste e' la firma corretta di calloc?",
+      "tags": [
+        "calloc-sig-ok"
+      ],
+      "pool": "calloc-sig",
+      "exclude": []
+    },
+    {
+      "prompt": "Quale di queste e' la firma corretta di free?",
+      "tags": [
+        "free-sig-ok"
+      ],
+      "pool": "free-sig",
+      "exclude": []
+    },
+    {
+      "prompt": "Quale di queste e' la firma corretta di atof?",
+      "tags": [
+        "atof-sig-ok"
+      ],
+      "pool": "atof-sig",
+      "exclude": []
+    },
+    {
+      "prompt": "Qual e' il tipo di ritorno di malloc e calloc?",
+      "tags": [
+        "alloc-ret"
+      ],
+      "pool": "ret-type",
+      "exclude": []
+    },
+    {
+      "prompt": "Qual e' il tipo di ritorno di free?",
+      "tags": [
+        "free-ret"
+      ],
+      "pool": "ret-type",
+      "exclude": []
+    },
+    {
+      "prompt": "Qual e' il tipo di ritorno di atof?",
+      "tags": [
+        "atof-ret"
+      ],
+      "pool": "ret-type",
+      "exclude": []
+    },
+    {
+      "prompt": "Quale dichiara un puntatore a funzione (int -> int)?",
+      "tags": [
+        "fn-ptr-int-ok"
+      ],
+      "pool": "fn-ptr-int",
+      "exclude": []
+    },
+    {
+      "prompt": "Quale dichiara un puntatore a funzione (void -> void)?",
+      "tags": [
+        "fn-ptr-void-ok"
+      ],
+      "pool": "fn-ptr-void",
+      "exclude": []
+    },
+    {
+      "prompt": "Cosa dichiara int* f(int)?",
+      "tags": [
+        "fn-ret-ptr-role"
+      ],
+      "pool": "fn-decl-role",
+      "exclude": []
+    },
+    {
+      "prompt": "Cosa dichiara int (*f)(int)?",
+      "tags": [
+        "fn-ptr-role"
+      ],
+      "pool": "fn-decl-role",
+      "exclude": []
+    },
+    {
+      "prompt": "Differenza sul contenuto tra malloc e calloc?",
+      "tags": [
+        "alloc-init-ok"
+      ],
+      "pool": "alloc-init",
+      "exclude": []
+    },
+    {
+      "prompt": "Differenza nei parametri tra malloc e calloc?",
+      "tags": [
+        "alloc-args-ok"
+      ],
+      "pool": "alloc-args",
+      "exclude": []
+    },
+    {
+      "prompt": "Cosa stampa? void f(int a){a=10;} int x=5; f(x); printf(\"%d\", x);",
+      "tags": [
+        "val-out"
+      ],
+      "pool": "pass-out",
+      "exclude": []
+    },
+    {
+      "prompt": "Cosa stampa? void f(int* a){*a=10;} int x=5; f(&x); printf(\"%d\", x);",
+      "tags": [
+        "ptr-out"
+      ],
+      "pool": "pass-out",
+      "exclude": []
+    },
+    {
+      "prompt": "Come dichiari e chiami modifica(...) per cambiare x?",
+      "tags": [
+        "pass-addr-ok"
+      ],
+      "pool": "pass-concept",
+      "exclude": []
+    },
+    {
+      "prompt": "Come verifichi se un FILE* f e' alla fine (EOF)?",
+      "tags": [
+        "feof-check-ok"
+      ],
+      "pool": "eof-check",
+      "exclude": []
+    },
+    {
+      "prompt": "Qual e' la firma corretta di feof?",
+      "tags": [
+        "feof-sig-ok"
+      ],
+      "pool": "feof-sig",
+      "exclude": []
+    },
+    {
+      "prompt": "Qual e' la firma corretta di fread?",
+      "tags": [
+        "fread-sig-ok"
+      ],
+      "pool": "fread-sig",
+      "exclude": []
+    },
+    {
+      "prompt": "Qual e' la firma corretta di strcmp?",
+      "tags": [
+        "strcmp-sig-ok"
+      ],
+      "pool": "strcmp-sig",
+      "exclude": []
+    },
+    {
+      "prompt": "Qual e' la firma corretta di strlen?",
+      "tags": [
+        "strlen-sig-ok"
+      ],
+      "pool": "strlen-sig",
+      "exclude": []
+    },
+    {
+      "prompt": "Qual e' la firma corretta di strcat?",
+      "tags": [
+        "strcat-sig-ok"
+      ],
+      "pool": "strcat-sig",
+      "exclude": []
+    },
+    {
+      "prompt": "Cosa ritorna strcmp(s1, s2) se sono uguali?",
+      "tags": [
+        "strcmp-eq-ok"
+      ],
+      "pool": "strcmp-eq",
+      "exclude": []
+    },
+    {
+      "prompt": "Quale funzione calcola la lunghezza di una stringa?",
+      "tags": [
+        "str-len-fn"
+      ],
+      "pool": "str-fn",
+      "exclude": []
+    },
+    {
+      "prompt": "Quale funzione accoda una stringa a un'altra?",
+      "tags": [
+        "str-cat-fn"
+      ],
+      "pool": "str-fn",
+      "exclude": []
+    },
+    {
+      "prompt": "Quale funzione confronta due stringhe?",
+      "tags": [
+        "str-cmp-fn"
+      ],
+      "pool": "str-fn",
+      "exclude": []
+    },
+    {
+      "prompt": "Quale funzione copia una stringa in un buffer?",
+      "tags": [
+        "str-cpy-fn"
+      ],
+      "pool": "str-fn",
+      "exclude": []
+    },
+    {
+      "prompt": "Cosa ritorna strlen(\"ciao\")?",
+      "tags": [
+        "strlen-ciao-ok"
+      ],
+      "pool": "strlen-ciao",
+      "exclude": []
+    },
+    {
+      "prompt": "Se M e' double**, di che tipo e' M[0]?",
+      "tags": [
+        "expr-double-1"
+      ],
+      "pool": "double-family",
+      "exclude": []
+    },
+    {
+      "prompt": "Se M e' double**, di che tipo e' M[0][0]?",
+      "tags": [
+        "expr-double"
+      ],
+      "pool": "double-family",
+      "exclude": []
+    },
+    {
+      "prompt": "Se M e' double, di che tipo e' &M?",
+      "tags": [
+        "expr-double-1"
+      ],
+      "pool": "double-family",
+      "exclude": []
+    },
+    {
+      "prompt": "Se M e' double*, di che tipo e' &M?",
+      "tags": [
+        "expr-double-2"
+      ],
+      "pool": "double-family",
+      "exclude": []
+    },
+    {
+      "prompt": "Se M e' double**, di che tipo e' &M?",
+      "tags": [
+        "expr-double-3"
+      ],
+      "pool": "double-family",
+      "exclude": []
+    },
+    {
+      "prompt": "Se M e' double***, di che tipo e' **M?",
+      "tags": [
+        "expr-double-1"
+      ],
+      "pool": "double-family",
+      "exclude": []
+    },
+    {
+      "prompt": "Qual e' il range di indici di un array di N elementi?",
+      "tags": [
+        "idx-range-ok"
+      ],
+      "pool": "idx-range",
+      "exclude": []
+    },
+    {
+      "prompt": "Qual e' il primo indice di un array di N elementi?",
+      "tags": [
+        "idx-first-ok"
+      ],
+      "pool": "idx-val",
+      "exclude": []
+    },
+    {
+      "prompt": "Qual e' l'ultimo indice di un array di N elementi?",
+      "tags": [
+        "idx-last-ok"
+      ],
+      "pool": "idx-val",
+      "exclude": []
+    }
+  ],
+  "answers": [
+    {
+      "text": "bool*",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "bool**",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "bool***",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "char*",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "char**",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "char***",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "short*",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "short**",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "short***",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "int*",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "int**",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "int***",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "long long*",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "long long**",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "long long***",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned char*",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned char**",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned char***",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned short*",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned short**",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned short***",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned int*",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned int**",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned int***",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned long long*",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned long long**",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned long long***",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "float*",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "float**",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "float***",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "double*",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "double**",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "double***",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "long double*",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "long double**",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "long double***",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "void*",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "void**",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "void***",
+      "tags": [
+        "pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "bool[]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "bool[][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "bool[][][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "char[]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "char[][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "char[][][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "short[]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "short[][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "short[][][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "int[]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "int[][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "int[][][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "long long[]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "long long[][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "long long[][][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned char[]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned char[][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned char[][][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned short[]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned short[][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned short[][][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned int[]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned int[][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned int[][][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned long long[]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned long long[][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned long long[][][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "float[]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "float[][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "float[][][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "double[]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "double[][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "double[][][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "long double[]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "long double[][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "long double[][][]",
+      "tags": [
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "bool",
+      "tags": [
+        "int-type",
+        "type"
+      ]
+    },
+    {
+      "text": "char",
+      "tags": [
+        "int-type",
+        "type"
+      ]
+    },
+    {
+      "text": "short",
+      "tags": [
+        "int-type",
+        "type"
+      ]
+    },
+    {
+      "text": "int",
+      "tags": [
+        "int-type",
+        "type"
+      ]
+    },
+    {
+      "text": "long long",
+      "tags": [
+        "int-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned char",
+      "tags": [
+        "int-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned short",
+      "tags": [
+        "int-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned int",
+      "tags": [
+        "int-type",
+        "type"
+      ]
+    },
+    {
+      "text": "unsigned long long",
+      "tags": [
+        "int-type",
+        "type"
+      ]
+    },
+    {
+      "text": "float",
+      "tags": [
+        "float-type",
+        "type"
+      ]
+    },
+    {
+      "text": "double",
+      "tags": [
+        "float-type",
+        "type"
+      ]
+    },
+    {
+      "text": "long double",
+      "tags": [
+        "float-type",
+        "type"
+      ]
+    },
+    {
+      "text": "long long",
+      "tags": [
+        "informal-pointer-type"
+      ]
+    },
+    {
+      "text": "int",
+      "tags": [
+        "argc-type"
+      ]
+    },
+    {
+      "text": "char**",
+      "tags": [
+        "argv-type",
+        "type"
+      ]
+    },
+    {
+      "text": "char*[]",
+      "tags": [
+        "argv-type",
+        "array-type",
+        "informal-pointer-type",
+        "type"
+      ]
+    },
+    {
+      "text": "int main(void)",
+      "tags": [
+        "main-sig-ok",
+        "main-sig"
+      ]
+    },
+    {
+      "text": "int main(int argc, char* argv[])",
+      "tags": [
+        "main-sig-ok",
+        "main-args-sig-ok",
+        "main-sig"
+      ]
+    },
+    {
+      "text": "int main(int argc, char** argv)",
+      "tags": [
+        "main-sig-ok",
+        "main-args-sig-ok",
+        "main-sig"
+      ]
+    },
+    {
+      "text": "void main(int argc, char* argv[])",
+      "tags": [
+        "main-sig"
+      ]
+    },
+    {
+      "text": "int main(char* argv[], int argc)",
+      "tags": [
+        "main-sig"
+      ]
+    },
+    {
+      "text": "int main(int argc, char* argv)",
+      "tags": [
+        "main-sig"
+      ]
+    },
+    {
+      "text": "int main(size_t argc, char** argv)",
+      "tags": [
+        "main-sig"
+      ]
+    },
+    {
+      "text": "int main(int argc, char argv[])",
+      "tags": [
+        "main-sig"
+      ]
+    },
+    {
+      "text": "float main(void)",
+      "tags": [
+        "main-sig"
+      ]
+    },
+    {
+      "text": "char* main(int argc, char** argv)",
+      "tags": [
+        "main-sig"
+      ]
+    },
+    {
+      "text": "numero di argomenti passati al main",
+      "tags": [
+        "argc-role",
+        "main-role"
+      ]
+    },
+    {
+      "text": "array di stringhe degli argomenti",
+      "tags": [
+        "argv-role",
+        "main-role"
+      ]
+    },
+    {
+      "text": "numero di byte degli argomenti",
+      "tags": [
+        "main-role"
+      ]
+    },
+    {
+      "text": "valore di ritorno del programma",
+      "tags": [
+        "main-role"
+      ]
+    },
+    {
+      "text": "puntatore al file eseguibile",
+      "tags": [
+        "main-role"
+      ]
+    },
+    {
+      "text": "void* malloc(size_t size)",
+      "tags": [
+        "malloc-sig-ok",
+        "malloc-sig"
+      ]
+    },
+    {
+      "text": "void malloc(size_t size)",
+      "tags": [
+        "malloc-sig"
+      ]
+    },
+    {
+      "text": "int* malloc(size_t size)",
+      "tags": [
+        "malloc-sig"
+      ]
+    },
+    {
+      "text": "void* malloc(size_t num, size_t size)",
+      "tags": [
+        "malloc-sig"
+      ]
+    },
+    {
+      "text": "void* malloc(int size)",
+      "tags": [
+        "malloc-sig"
+      ]
+    },
+    {
+      "text": "char* malloc(size_t size)",
+      "tags": [
+        "malloc-sig"
+      ]
+    },
+    {
+      "text": "void* calloc(size_t num, size_t size)",
+      "tags": [
+        "calloc-sig-ok",
+        "calloc-sig"
+      ]
+    },
+    {
+      "text": "void* calloc(size_t size)",
+      "tags": [
+        "calloc-sig"
+      ]
+    },
+    {
+      "text": "void calloc(size_t num, size_t size)",
+      "tags": [
+        "calloc-sig"
+      ]
+    },
+    {
+      "text": "int* calloc(size_t num, size_t size)",
+      "tags": [
+        "calloc-sig"
+      ]
+    },
+    {
+      "text": "void* calloc(int num, int size)",
+      "tags": [
+        "calloc-sig"
+      ]
+    },
+    {
+      "text": "void* calloc(void* ptr, size_t size)",
+      "tags": [
+        "calloc-sig"
+      ]
+    },
+    {
+      "text": "void free(void* ptr)",
+      "tags": [
+        "free-sig-ok",
+        "free-sig"
+      ]
+    },
+    {
+      "text": "int free(void* ptr)",
+      "tags": [
+        "free-sig"
+      ]
+    },
+    {
+      "text": "void* free(void* ptr)",
+      "tags": [
+        "free-sig"
+      ]
+    },
+    {
+      "text": "void free(void* ptr, size_t size)",
+      "tags": [
+        "free-sig"
+      ]
+    },
+    {
+      "text": "bool free(void* ptr)",
+      "tags": [
+        "free-sig"
+      ]
+    },
+    {
+      "text": "void free(char* ptr)",
+      "tags": [
+        "free-sig"
+      ]
+    },
+    {
+      "text": "double atof(const char* str)",
+      "tags": [
+        "atof-sig-ok",
+        "atof-sig"
+      ]
+    },
+    {
+      "text": "float atof(const char* str)",
+      "tags": [
+        "atof-sig"
+      ]
+    },
+    {
+      "text": "int atof(const char* str)",
+      "tags": [
+        "atof-sig"
+      ]
+    },
+    {
+      "text": "double atof(char str)",
+      "tags": [
+        "atof-sig"
+      ]
+    },
+    {
+      "text": "long double atof(const char* str)",
+      "tags": [
+        "atof-sig"
+      ]
+    },
+    {
+      "text": "void atof(const char* str, double* out)",
+      "tags": [
+        "atof-sig"
+      ]
+    },
+    {
+      "text": "void*",
+      "tags": [
+        "alloc-ret",
+        "ret-type"
+      ]
+    },
+    {
+      "text": "void",
+      "tags": [
+        "free-ret",
+        "ret-type"
+      ]
+    },
+    {
+      "text": "double",
+      "tags": [
+        "atof-ret",
+        "ret-type"
+      ]
+    },
+    {
+      "text": "float",
+      "tags": [
+        "ret-type"
+      ]
+    },
+    {
+      "text": "int",
+      "tags": [
+        "ret-type"
+      ]
+    },
+    {
+      "text": "bool",
+      "tags": [
+        "ret-type"
+      ]
+    },
+    {
+      "text": "size_t",
+      "tags": [
+        "ret-type"
+      ]
+    },
+    {
+      "text": "long double",
+      "tags": [
+        "ret-type"
+      ]
+    },
+    {
+      "text": "const char*",
+      "tags": [
+        "ret-type"
+      ]
+    },
+    {
+      "text": "int*",
+      "tags": [
+        "ret-type"
+      ]
+    },
+    {
+      "text": "char*",
+      "tags": [
+        "ret-type"
+      ]
+    },
+    {
+      "text": "int (*f)(int)",
+      "tags": [
+        "fn-ptr-int-ok",
+        "fn-ptr-int"
+      ]
+    },
+    {
+      "text": "int* f(int)",
+      "tags": [
+        "fn-ptr-int"
+      ]
+    },
+    {
+      "text": "int (*f)[int]",
+      "tags": [
+        "fn-ptr-int"
+      ]
+    },
+    {
+      "text": "int *(f)(int)",
+      "tags": [
+        "fn-ptr-int"
+      ]
+    },
+    {
+      "text": "(*int) f(int)",
+      "tags": [
+        "fn-ptr-int"
+      ]
+    },
+    {
+      "text": "void (*f)(void)",
+      "tags": [
+        "fn-ptr-void-ok",
+        "fn-ptr-void"
+      ]
+    },
+    {
+      "text": "void* f(void)",
+      "tags": [
+        "fn-ptr-void"
+      ]
+    },
+    {
+      "text": "void (*f[])(void)",
+      "tags": [
+        "fn-ptr-void"
+      ]
+    },
+    {
+      "text": "void *(f)(void)",
+      "tags": [
+        "fn-ptr-void"
+      ]
+    },
+    {
+      "text": "(*void) f(void)",
+      "tags": [
+        "fn-ptr-void"
+      ]
+    },
+    {
+      "text": "funzione che ritorna int*",
+      "tags": [
+        "fn-ret-ptr-role",
+        "fn-decl-role"
+      ]
+    },
+    {
+      "text": "puntatore a funzione che ritorna int",
+      "tags": [
+        "fn-ptr-role",
+        "fn-decl-role"
+      ]
+    },
+    {
+      "text": "array di puntatori a int",
+      "tags": [
+        "fn-decl-role"
+      ]
+    },
+    {
+      "text": "puntatore a puntatore a int",
+      "tags": [
+        "fn-decl-role"
+      ]
+    },
+    {
+      "text": "funzione che accetta int*",
+      "tags": [
+        "fn-decl-role"
+      ]
+    },
+    {
+      "text": "calloc azzera i byte, malloc no",
+      "tags": [
+        "alloc-init-ok",
+        "alloc-init"
+      ]
+    },
+    {
+      "text": "malloc azzera i byte, calloc no",
+      "tags": [
+        "alloc-init"
+      ]
+    },
+    {
+      "text": "entrambe azzerano i byte",
+      "tags": [
+        "alloc-init"
+      ]
+    },
+    {
+      "text": "nessuna azzera i byte",
+      "tags": [
+        "alloc-init"
+      ]
+    },
+    {
+      "text": "calloc alloca sullo stack",
+      "tags": [
+        "alloc-init"
+      ]
+    },
+    {
+      "text": "malloc(byte), calloc(n, byte_elem)",
+      "tags": [
+        "alloc-args-ok",
+        "alloc-args"
+      ]
+    },
+    {
+      "text": "malloc(n, byte), calloc(byte)",
+      "tags": [
+        "alloc-args"
+      ]
+    },
+    {
+      "text": "entrambe prendono solo i byte totali",
+      "tags": [
+        "alloc-args"
+      ]
+    },
+    {
+      "text": "calloc prende anche il vecchio ptr",
+      "tags": [
+        "alloc-args"
+      ]
+    },
+    {
+      "text": "malloc prende anche il tipo",
+      "tags": [
+        "alloc-args"
+      ]
+    },
+    {
+      "text": "5",
+      "tags": [
+        "val-out",
+        "pass-out"
+      ]
+    },
+    {
+      "text": "10",
+      "tags": [
+        "ptr-out",
+        "pass-out"
+      ]
+    },
+    {
+      "text": "0",
+      "tags": [
+        "pass-out"
+      ]
+    },
+    {
+      "text": "errore in compilazione",
+      "tags": [
+        "pass-out"
+      ]
+    },
+    {
+      "text": "indirizzo di x",
+      "tags": [
+        "pass-out"
+      ]
+    },
+    {
+      "text": "modifica(&x) con param int*",
+      "tags": [
+        "pass-addr-ok",
+        "pass-concept"
+      ]
+    },
+    {
+      "text": "modifica(x) con param int",
+      "tags": [
+        "pass-concept"
+      ]
+    },
+    {
+      "text": "modifica(*x) con param int*",
+      "tags": [
+        "pass-concept"
+      ]
+    },
+    {
+      "text": "modifica(&x) con param int",
+      "tags": [
+        "pass-concept"
+      ]
+    },
+    {
+      "text": "modifica(x) con param int*",
+      "tags": [
+        "pass-concept"
+      ]
+    },
+    {
+      "text": "feof(f) != 0",
+      "tags": [
+        "feof-check-ok",
+        "eof-check"
+      ]
+    },
+    {
+      "text": "f == NULL",
+      "tags": [
+        "eof-check"
+      ]
+    },
+    {
+      "text": "f == EOF",
+      "tags": [
+        "eof-check"
+      ]
+    },
+    {
+      "text": "ferror(f) != 0",
+      "tags": [
+        "eof-check"
+      ]
+    },
+    {
+      "text": "ftell(f) == 0",
+      "tags": [
+        "eof-check"
+      ]
+    },
+    {
+      "text": "int feof(FILE* stream)",
+      "tags": [
+        "feof-sig-ok",
+        "feof-sig"
+      ]
+    },
+    {
+      "text": "bool feof(FILE* stream)",
+      "tags": [
+        "feof-sig"
+      ]
+    },
+    {
+      "text": "void feof(FILE* stream)",
+      "tags": [
+        "feof-sig"
+      ]
+    },
+    {
+      "text": "int feof(FILE stream)",
+      "tags": [
+        "feof-sig"
+      ]
+    },
+    {
+      "text": "FILE* feof(FILE* stream)",
+      "tags": [
+        "feof-sig"
+      ]
+    },
+    {
+      "text": "size_t fread(void* ptr, size_t size, size_t count, FILE* stream)",
+      "tags": [
+        "fread-sig-ok",
+        "fread-sig"
+      ]
+    },
+    {
+      "text": "int fread(void* ptr, size_t size, FILE* stream)",
+      "tags": [
+        "fread-sig"
+      ]
+    },
+    {
+      "text": "void* fread(size_t size, size_t count, FILE* stream)",
+      "tags": [
+        "fread-sig"
+      ]
+    },
+    {
+      "text": "size_t fread(FILE* stream, void* ptr, size_t size)",
+      "tags": [
+        "fread-sig"
+      ]
+    },
+    {
+      "text": "void fread(void* ptr, size_t size, size_t count, FILE* stream)",
+      "tags": [
+        "fread-sig"
+      ]
+    },
+    {
+      "text": "int strcmp(const char* s1, const char* s2)",
+      "tags": [
+        "strcmp-sig-ok",
+        "strcmp-sig"
+      ]
+    },
+    {
+      "text": "bool strcmp(const char* s1, const char* s2)",
+      "tags": [
+        "strcmp-sig"
+      ]
+    },
+    {
+      "text": "char* strcmp(const char* s1, const char* s2)",
+      "tags": [
+        "strcmp-sig"
+      ]
+    },
+    {
+      "text": "size_t strcmp(const char* s1, const char* s2)",
+      "tags": [
+        "strcmp-sig"
+      ]
+    },
+    {
+      "text": "int strcmp(char s1, char s2)",
+      "tags": [
+        "strcmp-sig"
+      ]
+    },
+    {
+      "text": "size_t strlen(const char* s)",
+      "tags": [
+        "strlen-sig-ok",
+        "strlen-sig"
+      ]
+    },
+    {
+      "text": "int strlen(char s)",
+      "tags": [
+        "strlen-sig"
+      ]
+    },
+    {
+      "text": "void strlen(const char* s)",
+      "tags": [
+        "strlen-sig"
+      ]
+    },
+    {
+      "text": "char* strlen(const char* s)",
+      "tags": [
+        "strlen-sig"
+      ]
+    },
+    {
+      "text": "size_t strlen(const char* s, size_t n)",
+      "tags": [
+        "strlen-sig"
+      ]
+    },
+    {
+      "text": "char* strcat(char* dst, const char* src)",
+      "tags": [
+        "strcat-sig-ok",
+        "strcat-sig"
+      ]
+    },
+    {
+      "text": "void strcat(char* dst, const char* src)",
+      "tags": [
+        "strcat-sig"
+      ]
+    },
+    {
+      "text": "char* strcat(const char* dst, const char* src)",
+      "tags": [
+        "strcat-sig"
+      ]
+    },
+    {
+      "text": "int strcat(char* dst, const char* src)",
+      "tags": [
+        "strcat-sig"
+      ]
+    },
+    {
+      "text": "size_t strcat(char* dst, const char* src)",
+      "tags": [
+        "strcat-sig"
+      ]
+    },
+    {
+      "text": "0",
+      "tags": [
+        "strcmp-eq-ok",
+        "strcmp-eq"
+      ]
+    },
+    {
+      "text": "1",
+      "tags": [
+        "strcmp-eq"
+      ]
+    },
+    {
+      "text": "-1",
+      "tags": [
+        "strcmp-eq"
+      ]
+    },
+    {
+      "text": "true",
+      "tags": [
+        "strcmp-eq"
+      ]
+    },
+    {
+      "text": "strlen(s1)",
+      "tags": [
+        "strcmp-eq"
+      ]
+    },
+    {
+      "text": "strlen",
+      "tags": [
+        "str-len-fn",
+        "str-fn"
+      ]
+    },
+    {
+      "text": "strcat",
+      "tags": [
+        "str-cat-fn",
+        "str-fn"
+      ]
+    },
+    {
+      "text": "strcmp",
+      "tags": [
+        "str-cmp-fn",
+        "str-fn"
+      ]
+    },
+    {
+      "text": "strcpy",
+      "tags": [
+        "str-cpy-fn",
+        "str-fn"
+      ]
+    },
+    {
+      "text": "strchr",
+      "tags": [
+        "str-fn"
+      ]
+    },
+    {
+      "text": "4",
+      "tags": [
+        "strlen-ciao-ok",
+        "strlen-ciao"
+      ]
+    },
+    {
+      "text": "5",
+      "tags": [
+        "strlen-ciao"
+      ]
+    },
+    {
+      "text": "3",
+      "tags": [
+        "strlen-ciao"
+      ]
+    },
+    {
+      "text": "0",
+      "tags": [
+        "strlen-ciao"
+      ]
+    },
+    {
+      "text": "1",
+      "tags": [
+        "strlen-ciao"
+      ]
+    },
+    {
+      "text": "double",
+      "tags": [
+        "expr-double",
+        "double-family"
+      ]
+    },
+    {
+      "text": "double*",
+      "tags": [
+        "expr-double-1",
+        "double-family"
+      ]
+    },
+    {
+      "text": "double**",
+      "tags": [
+        "expr-double-2",
+        "double-family"
+      ]
+    },
+    {
+      "text": "double***",
+      "tags": [
+        "expr-double-3",
+        "double-family"
+      ]
+    },
+    {
+      "text": "void*",
+      "tags": [
+        "double-family"
+      ]
+    },
+    {
+      "text": "da 0 a N-1",
+      "tags": [
+        "idx-range-ok",
+        "idx-range"
+      ]
+    },
+    {
+      "text": "da 1 a N",
+      "tags": [
+        "idx-range"
+      ]
+    },
+    {
+      "text": "da 0 a N",
+      "tags": [
+        "idx-range"
+      ]
+    },
+    {
+      "text": "da 1 a N-1",
+      "tags": [
+        "idx-range"
+      ]
+    },
+    {
+      "text": "da -1 a N-1",
+      "tags": [
+        "idx-range"
+      ]
+    },
+    {
+      "text": "0",
+      "tags": [
+        "idx-first-ok",
+        "idx-val"
+      ]
+    },
+    {
+      "text": "N - 1",
+      "tags": [
+        "idx-last-ok",
+        "idx-val"
+      ]
+    },
+    {
+      "text": "N",
+      "tags": [
+        "idx-val"
+      ]
+    },
+    {
+      "text": "N + 1",
+      "tags": [
+        "idx-val"
+      ]
+    },
+    {
+      "text": "1",
+      "tags": [
+        "idx-val"
+      ]
+    }
+  ]
+}
